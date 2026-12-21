@@ -1,0 +1,31 @@
+name: AirCheck Build and Tests
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install Zig
+        run: python -m pip install ziglang==0.14.1
+
+      - name: Build AirCheck
+        run: sh build.sh
+
+      - name: Run tests
+        run: gcc -Wall -Wextra -Werror test.c -o test && ./test
