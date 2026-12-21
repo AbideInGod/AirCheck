@@ -1,10 +1,17 @@
-## Screenshots<img width="660" height="630" alt="AirCheck-3" src="https://github.com/user-attachments/assets/d50480e0-d7eb-4c76-b7d1-a8e34bdf6482" />
-<img width="660" height="630" alt="AirCheck-1" src="https://github.com/user-attachments/assets/5ed2a4b6-7217-46cf-ba60-812dbdc3acd1" />
-
-
 # AirCheck 1.0
 
 A portable Wi-Fi troubleshooting app for Windows 10 (1607 or newer) and Windows 11, x64.
+
+## Screenshots
+
+<p align="center">
+  <img width="48%" alt="AirCheck main interface" src="https://github.com/user-attachments/assets/5ed2a4b6-7217-46cf-ba60-812dbdc3acd1" />
+  <img width="48%" alt="AirCheck diagnostic results" src="https://github.com/user-attachments/assets/d50480e0-d7eb-4c76-b7d1-a8e34bdf6482" />
+</p>
+
+<p align="center">
+  Main interface and completed network diagnostics.
+</p>
 
 ## First run
 
